@@ -1,0 +1,6 @@
+@Cadastro_Cliente_BackEnd_DDD.Api_HostAddress = http://localhost:5089
+
+GET {{Cadastro_Cliente_BackEnd_DDD.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
