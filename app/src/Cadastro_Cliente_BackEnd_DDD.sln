@@ -1,0 +1,46 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Cadastro_Cliente_BackEnd_DDD.Api", "Cadastro_Cliente_BackEnd_DDD.Api\Cadastro_Cliente_BackEnd_DDD.Api.csproj", "{9AE3FB00-D46E-46BC-9103-A921E004FE97}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Cadastro_Cliente_BackEnd_DDD.Domain", "Cadastro_Cliente_BackEnd_DDD.Domain\Cadastro_Cliente_BackEnd_DDD.Domain.csproj", "{959A84F4-C289-46F8-A75B-307AA000F20F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Cadastro_Cliente_BackEnd_DDD.Application", "Cadastro_Cliente_BackEnd_DDD.Application\Cadastro_Cliente_BackEnd_DDD.Application.csproj", "{2E252CB1-CE07-4AC9-8888-70BB910A4979}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Cadastro_Cliente_BackEnd_DDD.Infrastructure", "Cadastro_Cliente_BackEnd_DDD.Infrastructure\Cadastro_Cliente_BackEnd_DDD.Infrastructure.csproj", "{BF8C948D-367D-4D77-895D-60439183A2D8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Cadastro_Cliente_BackEnd_DDD.Tests", "Cadastro_Cliente_BackEnd_DDD.Tests\Cadastro_Cliente_BackEnd_DDD.Tests.csproj", "{EF859D4F-345C-4CB1-A976-ADFA7A60692F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9AE3FB00-D46E-46BC-9103-A921E004FE97}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9AE3FB00-D46E-46BC-9103-A921E004FE97}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9AE3FB00-D46E-46BC-9103-A921E004FE97}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9AE3FB00-D46E-46BC-9103-A921E004FE97}.Release|Any CPU.Build.0 = Release|Any CPU
+		{959A84F4-C289-46F8-A75B-307AA000F20F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{959A84F4-C289-46F8-A75B-307AA000F20F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{959A84F4-C289-46F8-A75B-307AA000F20F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{959A84F4-C289-46F8-A75B-307AA000F20F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2E252CB1-CE07-4AC9-8888-70BB910A4979}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2E252CB1-CE07-4AC9-8888-70BB910A4979}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2E252CB1-CE07-4AC9-8888-70BB910A4979}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2E252CB1-CE07-4AC9-8888-70BB910A4979}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BF8C948D-367D-4D77-895D-60439183A2D8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BF8C948D-367D-4D77-895D-60439183A2D8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BF8C948D-367D-4D77-895D-60439183A2D8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BF8C948D-367D-4D77-895D-60439183A2D8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EF859D4F-345C-4CB1-A976-ADFA7A60692F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EF859D4F-345C-4CB1-A976-ADFA7A60692F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EF859D4F-345C-4CB1-A976-ADFA7A60692F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EF859D4F-345C-4CB1-A976-ADFA7A60692F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
